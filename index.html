@@ -1,0 +1,110 @@
+HTML
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Kezdőlap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGÁCIÓS MENÜ -->
+    <nav class="navigacio">
+        <div class="nav-kontener">
+            <a href="#" class="logo">LOGO</a>
+            
+            <!-- Láthatatlan checkbox a mobilmenü kapcsolásához -->
+            <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo">
+            <label for="menu-kapcsolo" class="hamburger">&#9776;</label>
+            
+            <ul class="menupontok">
+                <li><a href="#" class="aktiv">Főoldal</a></li>
+                <li><a href="#rolunk">Rólunk</a></li>
+                <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+                <li><a href="#galeria">Galéria</a></li>
+                <li><a href="#kapcsolat">Kapcsolat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO / NYITÓ SZEKCIÓ -->
+    <header class="hős-szekcio">
+        <div class="hős-tartalom">
+            <h1>Üdvözöllek a Weboldalamon</h1>
+            <p>Saját kódolású, modern, reszponzív felület minden eszközre optimalizálva.</p>
+            <a href="#szolgaltatasok" class="fő-gomb">Fedezd fel</a>
+        </div>
+    </header>
+
+    <!-- RÓLUNK SZEKCIÓ -->
+    <section id="rolunk" class="szekcio szurke-hatter">
+        <div class="kontener">
+            <h2>Rólunk</h2>
+            <div class="ketszlopos-elrendezes">
+                <div class="szoveg-doboz">
+                    <h3>Kik vagyunk mi?</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </div>
+                <div class="kep-helyettesito">Kép helye</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SZOLGÁLTATÁSOK SZEKCIÓ -->
+    <section id="szolgaltatasok" class="szekcio">
+        <div class="kontener">
+            <h2>Szolgáltatások</h2>
+            <div class="grid-elrendezes">
+                <div class="kartya">
+                    <h3>Tervezés</h3>
+                    <p>Egyedi, letisztult és modern drótvázak, arculatok készítése.</p>
+                </div>
+                <div class="kartya">
+                    <h3>Fejlesztés</h3>
+                    <p>Gyors, biztonságos és keresőbarát kódolás az alapoktól.</p>
+                </div>
+                <div class="kartya">
+                    <h3>Karbantartás</h3>
+                    <p>Folyamatos frissítések, technikai támogatás és optimalizálás.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALÉRIA SZEKCIÓ -->
+    <section id="galeria" class="szekcio szurke-hatter">
+        <div class="kontener">
+            <h2>Galéria</h2>
+            <div class="galeria-grid">
+                <div class="galeria-elem">Fotó 1</div>
+                <div class="galeria-elem">Fotó 2</div>
+                <div class="galeria-elem">Fotó 3</div>
+                <div class="galeria-elem">Fotó 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KAPCSOLAT SZEKCIÓ -->
+    <section id="kapcsolat" class="szekcio kapcsolat-szekcio">
+        <div class="kontener">
+            <h2>Kapcsolat</h2>
+            <div class="kapcsolat-kontener">
+                <p>Kérdésed van? Írj nekünk bátran!</p>
+                <form class="kapcsolat-urlap" onsubmit="event.preventDefault(); alert('Üzenet elküldve! (Ez csak demonstráció)');">
+                    <input type="text" placeholder="Neved" required>
+                    <input type="email" placeholder="E-mail címed" required>
+                    <textarea placeholder="Üzeneted..." rows="5" required></textarea>
+                    <button type="submit" class="fő-gomb">Üzenet küldése</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- LÁBLÉC -->
+    <footer>
+        <p>&copy; 2026 Minden jog fenntartva | Készítette: Saját Kód</p>
+    </footer>
+
+</body>
+</html>

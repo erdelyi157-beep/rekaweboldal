@@ -1,0 +1,292 @@
+/* --- GLOBÁLIS ALAPOK --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Lágy görgetés a menüpontokra kattintva */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.kontener {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.szekcio {
+    padding: 80px 0;
+}
+
+.szurke-hatter {
+    background-color: #f9f9f9;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #007bff;
+    margin: 10px auto 0 auto;
+}
+
+/* --- NAVIGÁCIÓ (PC) --- */
+.navigacio {
+    background-color: #111;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.nav-kontener {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.logo {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.menupontok {
+    display: flex;
+    list-style: none;
+}
+
+.menupontok a {
+    color: #ddd;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.menupontok a:hover, .menupontok a.aktiv {
+    color: #007bff;
+}
+
+.menu-kapcsolo, .hamburger {
+    display: none; /* PC-n elrejtjük a hamburger ikont */
+}
+
+/* --- HERO SZEKCIÓ --- */
+.hős-szekcio {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hős-tartalom h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.hős-tartalom p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.fő-gomb {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.fő-gomb:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* --- RÓLUNK SZEKCIÓ --- */
+.ketszlopos-elrendezes {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.szoveg-doboz, .kep-helyettesito {
+    flex: 1;
+}
+
+.kep-helyettesito {
+    background-color: #ddd;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* --- SZOLGÁLTATÁSOK (GRID) --- */
+.grid-elrendezes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.kartya {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s;
+    border-top: 4px solid #007bff;
+}
+
+.kartya:hover {
+    transform: translateY(-5px);
+}
+
+.kartya h3 {
+    margin-bottom: 15px;
+}
+
+/* --- GALÉRIA --- */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.galeria-elem {
+    background-color: #ccc;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 5px;
+    transition: opacity 0.3s;
+}
+
+.galeria-elem:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+/* --- KAPCSOLAT --- */
+.kapcsolat-kontener {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.kapcsolat-urlap {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.kapcsolat-urlap input, .kapcsolat-urlap textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* --- LÁBLÉC --- */
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* =======================================================
+   RESPONZÍV BEÁLLÍTÁSOK (MOBIL ÉS TABLET EXTRA STÍLUSOK)
+   ======================================================= */
+
+@media (max-width: 768px) {
+    /* Menü átalakítása mobilra */
+    .menupontok {
+        display: none; /* Alapból elrejtjük a listát mobilon */
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 68px; /* A fejléccel megegyező magasság */
+        left: 0;
+        background-color: #111;
+        text-align: center;
+        padding: 20px 0;
+        box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+    }
+
+    .menupontok li {
+        margin: 15px 0;
+    }
+
+    /* Hamburger ikon megjelenítése */
+    .hamburger {
+        display: block;
+        font-size: 1.8rem;
+        cursor: pointer;
+    }
+
+    /* HA a checkbox be van pipálva (klikkeltek a hamburgerre), mutassa a menüt */
+    .menu-kapcsolo:checked ~ .menupontok {
+        display: flex;
+    }
+
+    /* Hero szekció betűméretek mobilon */
+    .hős-tartalom h1 {
+        font-size: 2.2rem;
+    }
+
+    .hős-tartalom p {
+        font-size: 1rem;
+    }
+
+    /* Rólunk szekció egymás alá rendezése */
+    .ketszlopos-elrendezes {
+        flex-direction: column;
+    }
+}
